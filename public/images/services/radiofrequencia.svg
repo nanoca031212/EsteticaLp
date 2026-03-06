@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" preserveAspectRatio="xMidYMid slice">
+  <rect width="1000" height="750" fill="#F9FCFC"/>
+  <g transform="translate(360,240)" fill="none" stroke="#7ECECA" stroke-width="10" stroke-linecap="round">
+    <circle cx="140" cy="100" r="20"/>
+    <path d="M140 100 m-40 0 a40 40 0 1 0 80 0 a40 40 0 1 0 -80 0"/>
+    <path d="M140 100 m-80 0 a80 80 0 1 0 160 0 a80 80 0 1 0 -160 0"/>
+    <path d="M0 100 H 80"/>
+  </g>
+</svg>
